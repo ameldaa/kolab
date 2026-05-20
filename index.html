@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amelda | Creative Developer & Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Exo+2:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div class="custom-cursor" id="cursor"></div>
+<div class="custom-cursor-dot" id="cursorDot"></div>
+
+<!-- WELCOME SCREEN -->
+<div id="welcome-screen">
+  <div class="welcome-particles" id="welcomeParticles"></div>
+  <div class="welcome-glitch" id="welcomeText">AMELDA</div>
+  <div class="welcome-sub">Creative Developer & Designer</div>
+  <div class="welcome-bar"><div class="welcome-bar-fill"></div></div>
+</div>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">Amelda</div>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#skill">Skill</a></li>
+    <li><a href="#project">Project</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"></div>
+
+  <!-- floating particles -->
+  <div class="hero-particle" style="width:6px;height:6px;background:var(--purple);top:20%;left:10%;--d:5s;--dl:0s;--tx:20px;--ty:-40px;"></div>
+  <div class="hero-particle" style="width:4px;height:4px;background:var(--accent);top:70%;left:15%;--d:7s;--dl:1s;--tx:30px;--ty:-20px;"></div>
+  <div class="hero-particle" style="width:8px;height:8px;background:var(--purple-light);top:30%;right:12%;--d:6s;--dl:0.5s;--tx:-25px;--ty:-30px;"></div>
+  <div class="hero-particle" style="width:5px;height:5px;background:var(--accent);top:80%;right:18%;--d:8s;--dl:2s;--tx:-15px;--ty:-50px;"></div>
+  <div class="hero-particle" style="width:3px;height:3px;background:var(--purple-glow);top:50%;left:5%;--d:4s;--dl:1.5s;--tx:40px;--ty:20px;"></div>
+
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="hero-greeting">Hello, I'm</div>
+      <div class="hero-name">Amelda</div>
+    </div>
+
+    <div class="hero-photo-wrap">
+    <div class="hero-photo-ring">
+        <img src="ftaku.jpeg" alt="Amelda" class="hero-photo">
+        <div class="hero-photo">
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-title-wrap">
+      <div class="hero-role">Creative<br>Developer</div>
+      <div class="hero-role-big">& Designer</div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line"></div>
+
+<!-- ABOUT -->
+<section id="about">
+    </div>
+    <div class="about-content">
+      <div class="about-title">Creativity</div>
+      <div class="about-sub">Is My Passion</div>
+      <div class="hero-photo-wrap">
+    <div class="hero-photo-ring">
+        <img src="ftaku.jpeg" alt="Amelda" class="hero-photo">
+        <div class="hero-photo">
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+      <p class="about-text">
+        I'm <span class="h1">web developer and designer</span> passionate about experimenting with new <span class="h1">skills and creativity</span>. Driven by learning and curiosity, I'm always looking to explore and learn new development and design skills.
+      </p>
+      <a href="experince.html" class="main-btn">Exsplor</a>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line"></div>
+
+<!-- SKILLS -->
+<section id="skill">
+  <div class="section-title reveal">My Skills</div>
+
+  <div class="skills-grid reveal">
+    <div class="skill-item">
+      <div class="skill-header">
+        <div class="skill-icon" style="background:#e34f26;color:white;">H5</div>
+        <span class="skill-name">HTML</span>
+      </div>
+      <div class="skill-bar-bg">
+        <div class="skill-bar-fill" data-pct="80">80%</div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-header">
+        <div class="skill-icon" style="background:#7952b3;color:white;">B</div>
+        <span class="skill-name">Bootstrap</span>
+      </div>
+      <div class="skill-bar-bg">
+        <div class="skill-bar-fill" data-pct="75">75%</div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-header">
+        <div class="skill-icon" style="background:#1572b6;color:white;">C3</div>
+        <span class="skill-name">CSS</span>
+      </div>
+      <div class="skill-bar-bg">
+        <div class="skill-bar-fill" data-pct="70">70%</div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-header">
+        <div class="skill-icon" style="background:#f0db4f;color:#323330;">JS</div>
+        <span class="skill-name">JavaScript</span>
+      </div>
+      <div class="skill-bar-bg">
+        <div class="skill-bar-fill" data-pct="50">50%</div>
+      </div>
+    </div>
+
+    <div class="skill-item skill-github">
+      <div class="skill-header">
+        <div class="skill-icon" style="background:#24292e;color:white;"><i class="fab fa-github"></i></div>
+        <span class="skill-name">GitHub</span>
+      </div>
+      <div class="skill-bar-bg">
+        <div class="skill-bar-fill" data-pct="70">70%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line"></div>
+
+<!-- PROJECTS -->
+<section id="project">
+  <div class="section-title reveal">Project</div>
+
+  <div class="projects-grid reveal">
+    <div class="project-card">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a3a1a,#2a4a10);">
+        <img src="ft1.jpeg" alt="Kolaborasi 1"/>
+        <div class="project-thumb-overlay"></div>
+        <div class="project-thumb-label"></div>
+      </div>
+      <div class="project-info">
+        <div class="project-name">Kolaborasi 1</div>
+        <div class="project-desc">This program contains plastic waste recycling</div>
+        <a href="https://ameldaa.github.io/kolab1/" class="btn-work">learn More</a>
+        <a href="index6.html" class="main-btn"></a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a2a3a,#0a3a4a);">
+        <img src="ftevirontmen.png" alt="Evirontmen"/>
+        <div class="project-thumb-overlay"></div>
+        <div class="project-thumb-label"></div>
+      </div>
+      <div class="project-info">
+        <div class="project-name">Evironment</div>
+        <div class="project-desc">This program contains a clean and well-maintained environment</div>
+        <a href="https://ameldaa.github.io/environmen/" class="btn-work">learn More</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a1a3a,#2a0a3a);">
+        <img src="ftlazio.png" alt="Tugas 4"/>
+        <div class="project-thumb-overlay"></div>
+        <div class="project-thumb-label"></div>
+      </div>
+      <div class="project-info">
+        <div class="project-name">Tugas 4</div>
+        <div class="project-desc">This website contains business marketing</div>
+        <a href="https://ameldaa.github.io/landing-page-tugas-4/" class="btn-work">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-row2 reveal">
+    <div class="project-card">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#2a1a1a,#3a1a10);">
+        <img src="ftscool.png" alt="Tugas 2"/>
+        <div class="project-thumb-overlay"></div>
+        <div class="project-thumb-label"></div>
+      </div>
+      <div class="project-info">
+        <div class="project-name">Tugas 2</div>
+        <div class="project-desc">This program contains school promotions</div>
+        <a href="https://ameldaa.github.io/tugas-2/" class="btn-work">Learn More</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#3a1a1a,#2a0a0a);">
+        <img src="ft5.jpeg" alt="Tugas 5"/>
+        <div class="project-thumb-overlay"></div>
+        <div class="project-thumb-label"></div>
+      </div>
+      <div class="project-info">
+        <div class="project-name">Tugas 5</div>
+        <div class="project-desc">This website is about selling shoes</div>
+        <a href="https://ameldaa.github.io/tugas5/" class="btn-work">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-title reveal">Contact Us</div>
+
+  <div class="contact-wrap reveal">
+    <div>
+      <div class="contact-title">Get In Touch</div>
+      <div class="contact-info-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>JL.Salatiga</span>
+      </div>
+      <div class="contact-info-item">
+        <i class="fas fa-envelope"></i>
+        <span>ameldaisnaini2@gmail.com</span>
+      </div>
+      <div class="contact-info-item">
+        <i class="fas fa-phone"></i>
+        <span>085726513487</span>
+      </div>
+      <div class="contact-info-item">
+        <i class="fab fa-instagram"></i>
+        <span>@amelu444</span>
+      </div>
+      <div class="contact-info-item">
+        <i class="fab fa-tiktok"></i>
+        <span>ameluaa</span>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Your Message"></textarea>
+      <button class="contact-submit">Send Message</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>Our Store</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#skill">Skill</a>
+      <a href="#project">Project</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Footer Link</h4>
+      <a href="#">Term & Condition</a>
+      <a href="#">News</a>
+      <a href="#">Learning</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get In Touch</h4>
+      <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i> JL.Salatiga</div>
+      <div class="footer-contact-item"><i class="fas fa-phone"></i> 085726513487</div>
+      <div class="footer-contact-item"><i class="fab fa-instagram"></i> @amelu444</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

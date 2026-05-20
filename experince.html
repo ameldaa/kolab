@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Web Development</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+  body {
+    background: #0d0a1a;
+    font-family: 'Outfit', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    position: relative;
+    overflow-x: hidden;
+  }
+ 
+  /* Background glow blobs */
+  body::before {
+    content: '';
+    position: fixed;
+    top: -100px;
+    left: -100px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(120, 40, 200, 0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+ 
+  body::after {
+    content: '';
+    position: fixed;
+    bottom: -100px;
+    right: -100px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(160, 60, 220, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+ 
+  .card {
+    background: linear-gradient(145deg, #13102a, #1a1235);
+    border: 1px solid rgba(160, 80, 240, 0.25);
+    border-radius: 24px;
+    max-width: 780px;
+    width: 100%;
+    padding: 52px 56px;
+    box-shadow:
+      0 0 0 1px rgba(120, 60, 200, 0.1),
+      0 20px 60px rgba(80, 20, 160, 0.35),
+      inset 0 1px 0 rgba(200, 150, 255, 0.08);
+    position: relative;
+    overflow: hidden;
+  }
+ 
+  /* Top-left corner glow inside card */
+  .card::before {
+    content: '';
+    position: absolute;
+    top: -60px;
+    left: -60px;
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle, rgba(140, 60, 220, 0.2) 0%, transparent 70%);
+    pointer-events: none;
+  }
+ 
+  /* Decorative top bar */
+  .top-bar {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #7c3aed, #a855f7, #c084fc);
+    border-radius: 0 0 4px 4px;
+  }
+ 
+  h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 36px;
+    letter-spacing: 0.3px;
+    position: relative;
+  }
+ 
+  h1 span {
+    background: linear-gradient(135deg, #c084fc, #a855f7, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+ 
+  /* Divider under title */
+  .divider {
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #a855f7, transparent);
+    margin: -24px auto 36px;
+    border-radius: 2px;
+  }
+ 
+  p {
+    font-size: 15.5px;
+    font-weight: 400;
+    color: rgba(210, 190, 240, 0.82);
+    line-height: 1.85;
+    text-align: justify;
+    margin-bottom: 24px;
+    position: relative;
+  }
+ 
+  p:last-child {
+    margin-bottom: 0;
+  }
+ 
+  /* First letter drop cap on first paragraph */
+  p:first-of-type::first-letter {
+    font-size: 52px;
+    font-weight: 700;
+    color: #a855f7;
+    float: left;
+    line-height: 0.8;
+    margin-right: 8px;
+    margin-top: 6px;
+    font-family: 'Outfit', sans-serif;
+  }
+ 
+  /* Highlight the quoted text */
+  .highlight {
+    color: #c084fc;
+    font-style: italic;
+  }
+ 
+  @media (max-width: 600px) {
+    .card { padding: 36px 24px; }
+    h1 { font-size: 22px; }
+    p { font-size: 14.5px; }
+    p:first-of-type::first-letter { font-size: 40px; }
+  }
+</style>
+</head>
+<body>
+ 
+<div class="card">
+  <div class="top-bar"></div>
+ 
+  <h1><span>My Web Development</span></h1>
+  <div class="divider"></div>
+ 
+  <p>
+    Hello everyone! My name is Amelda Isnaini, a tenth-grade Software Engineering student at SMKN Tengaran. Recently, Mrs. Uli gave us a big challenge for our final project: building a personal portfolio website from scratch. I knew it wouldn't be easy, but I was ready to turn my ideas into reality.
+  </p>
+ 
+  <p>
+    I started the journey by brainstorming ideas on Figma. I wanted a modern look, so I spent hours playing with gradients and glassmorphism effects. The real challenge was making the layout look good for both desktop and mobile users. I remember staying up late just to make sure every button was in the right place before I even touched a single line of code.
+  </p>
+ 
+  <p>
+    Then came the <span class="highlight">"final boss"</span>: the coding phase. Transitioning from a beautiful Figma design to HTML and CSS was like solving a giant puzzle. There was a moment when my navigation bar completely disappeared, and I felt so frustrated. I spent almost an hour debugging, only to find out I had a tiny typo in my class name! However, everything changed when I implemented Bootstrap. Suddenly, my website looked professional and worked perfectly on my phone. That <span class="highlight">"Eureka!"</span> moment made all the stress disappear.
+  </p>
+ 
+  <p>
+    Looking back, this project was a huge learning curve for me. It taught me that being a developer is 80% problem-solving. I'm so happy with how my portfolio turned out. This experience didn't just give me a website — it gave me confidence, patience, and a true passion for web development.
+  </p>
+</div>
+ 
+</body>
+</html>
